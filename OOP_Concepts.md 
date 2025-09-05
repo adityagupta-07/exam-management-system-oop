@@ -1,0 +1,8 @@
+# Object-Oriented Programming (OOP) Concepts
+
+1. Class – Blueprint for creating objects.
+2. Object – Instance of a class.
+3. Encapsulation – Wrapping data & methods together.
+4. Inheritance – One class can inherit fields & methods of another.
+5. Polymorphism – Same method name, different behavior.
+6. Abstraction – Hiding implementation details, showing only essential features.
